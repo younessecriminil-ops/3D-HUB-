@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+.DS_Store
+*.log
+.vscode/settings.json
+sample_data/*.jsonl
